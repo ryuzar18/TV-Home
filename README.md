@@ -3,7 +3,9 @@
 TV Home adalah peluncur (launcher) untuk Android TV: layar utama yang menampilkan
 aplikasi TV sebagai ubin (tile) yang bisa dibuka dengan remote. Ditujukan untuk
 pengguna TV yang ingin layar utama yang bersih dan cepat — tanpa iklan, tanpa
-rekomendasi konten, hanya aplikasi sendiri, jam, dan wallpaper.
+rekomendasi konten, hanya aplikasi sendiri, jam, dan wallpaper. Desain
+tampilannya mengikuti Plume Launcher, dan ke-10 wallpaper-nya berasal dari
+repositori Plume Launcher (lihat bagian Lisensi).
 
 - Paket: `com.gathin.tvhome`
 - Versi: 3.6.4 (versionCode 19)
@@ -65,9 +67,12 @@ repositori — keystore tidak ada di dalam repositori ini.
   `halloween_pumpkin_dark.webp`, `halloween_bat.webp`, `halloween_ghost.webp`)
   — dari Microsoft Fluent Emoji 3D, di bawah Lisensi MIT, lihat
   `ICONS-LICENSE-FLUENT-EMOJI.txt`.
-- **Wallpaper** — tidak ada pernyataan lisensi atau hak cipta untuk ke-10
-  wallpaper di dalam berkas repositori ini, jadi README ini tidak menyatakan
-  lisensi apa pun untuk wallpaper tersebut.
+- **Wallpaper** — ke-10 wallpaper berasal dari Plume Launcher
+  (`aradhyas8/Plume_Launcher`, Copyright (C) 2026 aradhyas8), di bawah
+  GNU General Public License v3.0 (GPL-3.0); pemilik proyek Plume yang
+  menyediakan file-file tersebut. Teks lengkap lisensinya ada di berkas
+  `LICENSE-GPL-3.0.txt` pada repositori ini (berlaku untuk wallpaper;
+  kode aplikasi tetap mengikuti bagian di atas).
 
 ## Konten
 
@@ -76,5 +81,5 @@ repositori — keystore tidak ada di dalam repositori ini.
   `app/src/main/assets/wallpapers/` dan ikut terpasang bersama aplikasi:
   Alpine Dawn, Forest Mist, Coastal Dusk, Autumn Canopy, Arctic Aurora,
   Sand Dunes, Aerial River, Ocean Reef, Cherry Blossom, dan Moonlit Ridge.
-  Wallpaper-walpaper ini disertakan bersama aplikasi; tidak ada pernyataan
-  lisensi atau hak atas gambar-gambar tersebut di dalam berkas repositori ini.
+  Wallpaper-walpaper ini berasal dari Plume Launcher (lihat bagian Lisensi)
+  dan dilisensikan GPL-3.0.
